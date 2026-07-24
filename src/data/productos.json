@@ -1,0 +1,330 @@
+[
+  {
+    "id": "g01",
+    "slug": "alfajor-triple-chocolate",
+    "nombre": "Alfajor Triple Chocolate x6",
+    "categoria": "golosinas",
+    "categoriaLabel": "Golosinas",
+    "precio": null,
+    "imagenes": [
+      "https://placehold.co/800x800/f9fafb/111827?text=Alfajor%20Triple%20Chocolate%20x6&font=poppins",
+      "https://placehold.co/800x800/ffedd5/111827?text=Alfajor%20Triple%20Chocolate%20x6&font=poppins"
+    ],
+    "descripcion": "Caja de 6 unidades de alfajor triple de chocolate, ideal para reposición de kiosco. Alta rotación durante todo el año, formato individual listo para exhibir en mostrador.",
+    "destacado": true
+  },
+  {
+    "id": "g02",
+    "slug": "caramelos-masticables-surtidos",
+    "nombre": "Caramelos Masticables Surtidos x100",
+    "categoria": "golosinas",
+    "categoriaLabel": "Golosinas",
+    "precio": "3200",
+    "imagenes": [
+      "https://placehold.co/800x800/f9fafb/111827?text=Caramelos%20Masticables%20Surtidos%20x100&font=poppins"
+    ],
+    "descripcion": "Bolsa por 100 unidades de caramelos masticables surtidos, sabores frutales. Uno de los productos de mayor rotación en kioscos escolares y de barrio.",
+    "destacado": true
+  },
+  {
+    "id": "g03",
+    "slug": "chicles-globo-frutal",
+    "nombre": "Chicles Globo Frutal x50",
+    "categoria": "golosinas",
+    "categoriaLabel": "Golosinas",
+    "precio": null,
+    "imagenes": [
+      "https://placehold.co/800x800/f9fafb/111827?text=Chicles%20Globo%20Frutal%20x50&font=poppins"
+    ],
+    "descripcion": "Display de 50 unidades de chicles con globo, sabor frutal. Formato individual con envoltorio resistente para exhibición en caja.",
+    "destacado": false
+  },
+  {
+    "id": "g04",
+    "slug": "chupetines-rellenos-x30",
+    "nombre": "Chupetines Rellenos x30",
+    "categoria": "golosinas",
+    "categoriaLabel": "Golosinas",
+    "precio": "2800",
+    "imagenes": [
+      "https://placehold.co/800x800/f9fafb/111827?text=Chupetines%20Rellenos%20x30&font=poppins"
+    ],
+    "descripcion": "Caja de 30 chupetines rellenos de sabores surtidos. Producto de alta demanda en kioscos escolares y comercios de cercanía.",
+    "destacado": false
+  },
+  {
+    "id": "g05",
+    "slug": "turron-de-mani-clasico",
+    "nombre": "Turrón de Maní Clásico x24",
+    "categoria": "golosinas",
+    "categoriaLabel": "Golosinas",
+    "precio": null,
+    "imagenes": [
+      "https://placehold.co/800x800/f9fafb/111827?text=Turr%C3%B3n%20de%20Man%C3%AD%20Cl%C3%A1sico%20x24&font=poppins"
+    ],
+    "descripcion": "Display de 24 unidades de turrón de maní tradicional. Clásico infaltable en el mostrador de cualquier kiosco.",
+    "destacado": false
+  },
+  {
+    "id": "b01",
+    "slug": "agua-saborizada-pomelo-500ml",
+    "nombre": "Agua Saborizada Pomelo 500ml x12",
+    "categoria": "bebidas-saborizadas",
+    "categoriaLabel": "Bebidas saborizadas",
+    "precio": "6400",
+    "imagenes": [
+      "https://placehold.co/800x800/f9fafb/111827?text=Agua%20Saborizada%20Pomelo%20500ml%20x12&font=poppins",
+      "https://placehold.co/800x800/ffedd5/111827?text=Agua%20Saborizada%20Pomelo%20500ml%20x12&font=poppins"
+    ],
+    "descripcion": "Pack por 12 unidades de agua saborizada sabor pomelo, botella de 500ml. Producto fresco de alta rotación en época estival.",
+    "destacado": true
+  },
+  {
+    "id": "b02",
+    "slug": "gaseosa-cola-1-5l",
+    "nombre": "Gaseosa Cola 1.5L x6",
+    "categoria": "bebidas-saborizadas",
+    "categoriaLabel": "Bebidas saborizadas",
+    "precio": null,
+    "imagenes": [
+      "https://placehold.co/800x800/f9fafb/111827?text=Gaseosa%20Cola%201.5L%20x6&font=poppins"
+    ],
+    "descripcion": "Pack por 6 botellas de gaseosa cola de 1.5 litros. Uno de los productos más consultados por almacenes y minimercados.",
+    "destacado": true
+  },
+  {
+    "id": "b03",
+    "slug": "isotonica-naranja-500ml",
+    "nombre": "Bebida Isotónica Naranja 500ml x12",
+    "categoria": "bebidas-saborizadas",
+    "categoriaLabel": "Bebidas saborizadas",
+    "precio": "8100",
+    "imagenes": [
+      "https://placehold.co/800x800/f9fafb/111827?text=Bebida%20Isot%C3%B3nica%20Naranja%20500ml%20x12&font=poppins"
+    ],
+    "descripcion": "Pack por 12 unidades de bebida isotónica sabor naranja. Muy pedida en comercios cercanos a clubes y gimnasios.",
+    "destacado": false
+  },
+  {
+    "id": "b04",
+    "slug": "jugo-multifruta-tetra-200ml",
+    "nombre": "Jugo Multifruta Tetra 200ml x27",
+    "categoria": "bebidas-saborizadas",
+    "categoriaLabel": "Bebidas saborizadas",
+    "precio": null,
+    "imagenes": [
+      "https://placehold.co/800x800/f9fafb/111827?text=Jugo%20Multifruta%20Tetra%20200ml%20x27&font=poppins"
+    ],
+    "descripcion": "Fardo de 27 unidades de jugo multifruta en tetra de 200ml. Formato ideal para kioscos escolares.",
+    "destacado": false
+  },
+  {
+    "id": "b05",
+    "slug": "energizante-clasica-473ml",
+    "nombre": "Bebida Energizante Clásica 473ml x24",
+    "categoria": "bebidas-saborizadas",
+    "categoriaLabel": "Bebidas saborizadas",
+    "precio": "15200",
+    "imagenes": [
+      "https://placehold.co/800x800/f9fafb/111827?text=Bebida%20Energizante%20Cl%C3%A1sica%20473ml%20x24&font=poppins"
+    ],
+    "descripcion": "Pack por 24 latas de bebida energizante sabor clásico, 473ml. Alta demanda en kioscos nocturnos y zonas de bares.",
+    "destacado": true
+  },
+  {
+    "id": "n01",
+    "slug": "papas-fritas-clasicas-x24",
+    "nombre": "Papas Fritas Clásicas 45g x24",
+    "categoria": "productos-nacionales",
+    "categoriaLabel": "Productos nacionales",
+    "precio": null,
+    "imagenes": [
+      "https://placehold.co/800x800/f9fafb/111827?text=Papas%20Fritas%20Cl%C3%A1sicas%2045g%20x24&font=poppins"
+    ],
+    "descripcion": "Caja de 24 unidades de papas fritas sabor clásico, formato individual 45g. Snack de altísima rotación diaria.",
+    "destacado": true
+  },
+  {
+    "id": "n02",
+    "slug": "galletitas-dulces-surtidas",
+    "nombre": "Galletitas Dulces Surtidas x18",
+    "categoria": "productos-nacionales",
+    "categoriaLabel": "Productos nacionales",
+    "precio": "5300",
+    "imagenes": [
+      "https://placehold.co/800x800/f9fafb/111827?text=Galletitas%20Dulces%20Surtidas%20x18&font=poppins"
+    ],
+    "descripcion": "Caja de 18 paquetes de galletitas dulces surtidas, marcas nacionales reconocidas. Infaltable en la góndola de almacén.",
+    "destacado": false
+  },
+  {
+    "id": "n03",
+    "slug": "galletitas-de-agua-x18",
+    "nombre": "Galletitas de Agua x18",
+    "categoria": "productos-nacionales",
+    "categoriaLabel": "Productos nacionales",
+    "precio": null,
+    "imagenes": [
+      "https://placehold.co/800x800/f9fafb/111827?text=Galletitas%20de%20Agua%20x18&font=poppins"
+    ],
+    "descripcion": "Caja de 18 paquetes de galletitas de agua tradicionales. Producto de consumo constante todo el año.",
+    "destacado": false
+  },
+  {
+    "id": "n04",
+    "slug": "snacks-de-maiz-sabor-queso",
+    "nombre": "Snacks de Maíz Sabor Queso x20",
+    "categoria": "productos-nacionales",
+    "categoriaLabel": "Productos nacionales",
+    "precio": "4700",
+    "imagenes": [
+      "https://placehold.co/800x800/f9fafb/111827?text=Snacks%20de%20Ma%C3%ADz%20Sabor%20Queso%20x20&font=poppins"
+    ],
+    "descripcion": "Caja de 20 unidades de snacks de maíz sabor queso. Muy consultado por kioscos escolares y comercios de barrio.",
+    "destacado": false
+  },
+  {
+    "id": "n05",
+    "slug": "barritas-de-cereal-mixtas",
+    "nombre": "Barritas de Cereal Mixtas x24",
+    "categoria": "productos-nacionales",
+    "categoriaLabel": "Productos nacionales",
+    "precio": null,
+    "imagenes": [
+      "https://placehold.co/800x800/f9fafb/111827?text=Barritas%20de%20Cereal%20Mixtas%20x24&font=poppins"
+    ],
+    "descripcion": "Display de 24 barritas de cereal sabores mixtos. Opción saludable de alta demanda en comercios y kioscos.",
+    "destacado": false
+  },
+  {
+    "id": "i01",
+    "slug": "chocolate-importado-avellanas",
+    "nombre": "Chocolate Importado con Avellanas",
+    "categoria": "productos-importados",
+    "categoriaLabel": "Productos importados",
+    "precio": null,
+    "imagenes": [
+      "https://placehold.co/800x800/f9fafb/111827?text=Chocolate%20Importado%20con%20Avellanas&font=poppins",
+      "https://placehold.co/800x800/ffedd5/111827?text=Chocolate%20Importado%20con%20Avellanas&font=poppins"
+    ],
+    "descripcion": "Barra de chocolate importado relleno de crema de avellanas. Producto premium para diferenciar tu comercio.",
+    "destacado": true
+  },
+  {
+    "id": "i02",
+    "slug": "gomitas-importadas-acidas",
+    "nombre": "Gomitas Importadas Ácidas x30",
+    "categoria": "productos-importados",
+    "categoriaLabel": "Productos importados",
+    "precio": "9800",
+    "imagenes": [
+      "https://placehold.co/800x800/f9fafb/111827?text=Gomitas%20Importadas%20%C3%81cidas%20x30&font=poppins"
+    ],
+    "descripcion": "Bolsa de 30 unidades de gomitas ácidas importadas, sabores surtidos. Muy pedidas por el público joven.",
+    "destacado": false
+  },
+  {
+    "id": "i03",
+    "slug": "snack-importado-picante",
+    "nombre": "Snack Importado Sabor Picante",
+    "categoria": "productos-importados",
+    "categoriaLabel": "Productos importados",
+    "precio": null,
+    "imagenes": [
+      "https://placehold.co/800x800/f9fafb/111827?text=Snack%20Importado%20Sabor%20Picante&font=poppins"
+    ],
+    "descripcion": "Snack de origen importado sabor picante, formato individual. Producto diferencial de alta demanda en redes sociales.",
+    "destacado": true
+  },
+  {
+    "id": "i04",
+    "slug": "bebida-importada-cola-lata",
+    "nombre": "Bebida Importada Cola en Lata x24",
+    "categoria": "productos-importados",
+    "categoriaLabel": "Productos importados",
+    "precio": null,
+    "imagenes": [
+      "https://placehold.co/800x800/f9fafb/111827?text=Bebida%20Importada%20Cola%20en%20Lata%20x24&font=poppins"
+    ],
+    "descripcion": "Pack por 24 latas de bebida cola importada. Consultar disponibilidad de stock actualizado por WhatsApp.",
+    "destacado": false
+  },
+  {
+    "id": "i05",
+    "slug": "galletitas-importadas-chips",
+    "nombre": "Galletitas Importadas con Chips de Chocolate",
+    "categoria": "productos-importados",
+    "categoriaLabel": "Productos importados",
+    "precio": "7600",
+    "imagenes": [
+      "https://placehold.co/800x800/f9fafb/111827?text=Galletitas%20Importadas%20con%20Chips%20de%20Chocolate&font=poppins"
+    ],
+    "descripcion": "Paquete de galletitas importadas con chips de chocolate. Producto premium ideal para comercios gourmet y kioscos boutique.",
+    "destacado": false
+  },
+  {
+    "id": "c01",
+    "slug": "pan-lactal-blanco",
+    "nombre": "Pan Lactal Blanco x24 paquetes",
+    "categoria": "consumo-diario",
+    "categoriaLabel": "Consumo diario",
+    "precio": null,
+    "imagenes": [
+      "https://placehold.co/800x800/f9fafb/111827?text=Pan%20Lactal%20Blanco%20x24%20paquetes&font=poppins"
+    ],
+    "descripcion": "Caja de 24 paquetes de pan lactal blanco. Producto de consumo diario infaltable en almacenes y minimercados.",
+    "destacado": false
+  },
+  {
+    "id": "c02",
+    "slug": "aceite-girasol-900ml",
+    "nombre": "Aceite de Girasol 900ml x12",
+    "categoria": "consumo-diario",
+    "categoriaLabel": "Consumo diario",
+    "precio": "13400",
+    "imagenes": [
+      "https://placehold.co/800x800/f9fafb/111827?text=Aceite%20de%20Girasol%20900ml%20x12&font=poppins"
+    ],
+    "descripcion": "Pack por 12 botellas de aceite de girasol de 900ml. Producto básico de consumo diario de alta rotación.",
+    "destacado": true
+  },
+  {
+    "id": "c03",
+    "slug": "arroz-largo-fino-1kg",
+    "nombre": "Arroz Largo Fino 1kg x10",
+    "categoria": "consumo-diario",
+    "categoriaLabel": "Consumo diario",
+    "precio": null,
+    "imagenes": [
+      "https://placehold.co/800x800/f9fafb/111827?text=Arroz%20Largo%20Fino%201kg%20x10&font=poppins"
+    ],
+    "descripcion": "Caja de 10 paquetes de arroz largo fino de 1kg. Infaltable en la góndola de cualquier almacén de barrio.",
+    "destacado": false
+  },
+  {
+    "id": "c04",
+    "slug": "papel-higienico-x4",
+    "nombre": "Papel Higiénico Hoja Doble x4 (por caja x12)",
+    "categoria": "consumo-diario",
+    "categoriaLabel": "Consumo diario",
+    "precio": "8900",
+    "imagenes": [
+      "https://placehold.co/800x800/f9fafb/111827?text=Papel%20Higi%C3%A9nico%20Hoja%20Doble%20x4%20(por%20caja%20x12)&font=poppins"
+    ],
+    "descripcion": "Caja de 12 packs de papel higiénico hoja doble x4 unidades. Producto de consumo diario de reposición constante.",
+    "destacado": false
+  },
+  {
+    "id": "c05",
+    "slug": "yerba-mate-1kg",
+    "nombre": "Yerba Mate 1kg x10",
+    "categoria": "consumo-diario",
+    "categoriaLabel": "Consumo diario",
+    "precio": null,
+    "imagenes": [
+      "https://placehold.co/800x800/f9fafb/111827?text=Yerba%20Mate%201kg%20x10&font=poppins"
+    ],
+    "descripcion": "Caja de 10 paquetes de yerba mate de 1kg, marca de consumo masivo. Uno de los productos de mayor rotación en almacenes.",
+    "destacado": true
+  }
+]

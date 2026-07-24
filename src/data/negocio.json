@@ -1,0 +1,107 @@
+{
+  "nombre": "Distribuidora City",
+  "tagline": "Mayorista de golosinas, bebidas y consumo diario en Temperley",
+  "descripcionCorta": "Distribuidora mayorista de golosinas, bebidas saborizadas, productos nacionales, importados y de consumo diario para kioscos, comercios y supermercados de Temperley y la zona sur del Gran Buenos Aires.",
+  "direccion": {
+    "calle": "Av. Hipólito Yrigoyen 1234",
+    "localidad": "Temperley",
+    "partido": "Lomas de Zamora",
+    "provincia": "Buenos Aires",
+    "pais": "Argentina",
+    "cp": "1834"
+  },
+  "telefono": "+541155551234",
+  "whatsapp": "5491155551234",
+  "email": "ventas@distribuidoracity.com.ar",
+  "horario": [
+    { "dias": "Lunes a Viernes", "horas": "8:00 a 18:00" },
+    { "dias": "Sábados", "horas": "8:00 a 13:00" }
+  ],
+  "coordenadas": { "lat": -34.7756, "lng": -58.3969 },
+  "mapsEmbedUrl": "https://www.google.com/maps?q=Temperley,Buenos+Aires&output=embed",
+  "redes": {
+    "instagram": "https://instagram.com/distribuidoracity"
+  },
+  "condicionesComerciales": {
+    "pedidoMinimo": "Varía según categoría, se confirma por WhatsApp",
+    "zonaEnvio": "Temperley, Lomas de Zamora, Banfield, Adrogué y alrededores",
+    "formaPago": "Efectivo, transferencia y otros medios a coordinar"
+  },
+  "badges": [
+    "Stock permanente",
+    "Atención personalizada",
+    "Pedido mínimo accesible",
+    "Envíos a la zona sur del GBA"
+  ],
+  "testimonios": [
+    {
+      "nombre": "Marcela G.",
+      "comercio": "Kiosco Los Aromos, Temperley",
+      "texto": "Trabajo con Distribuidora City hace más de dos años. Siempre tienen stock y responden rápido por WhatsApp cuando necesito reponer con urgencia."
+    },
+    {
+      "nombre": "Julián P.",
+      "comercio": "Almacén Don Julián, Banfield",
+      "texto": "Lo que más valoro es la atención directa y los precios mayoristas claros. Arman el pedido combinado de golosinas, bebidas y consumo diario en un solo envío."
+    },
+    {
+      "nombre": "Rosana T.",
+      "comercio": "Maxikiosco Rosana, Lomas de Zamora",
+      "texto": "Buena variedad de importados, algo que no encontraba fácil con otros mayoristas de la zona. Recomendable para diferenciarse en el mostrador."
+    }
+  ],
+  "faqsGenerales": [
+    {
+      "categoria": "Pedidos",
+      "preguntas": [
+        {
+          "pregunta": "¿Cómo hago un pedido en Distribuidora City?",
+          "respuesta": "Todo el proceso se maneja por WhatsApp: nos escribís con lo que necesitás (podés usar el botón de consulta de cada producto o categoría) y armamos el pedido con nuestro equipo de ventas."
+        },
+        {
+          "pregunta": "¿Cuál es el pedido mínimo?",
+          "respuesta": "El pedido mínimo varía según la categoría y el mix de productos. Te lo confirmamos al momento de coordinar tu pedido por WhatsApp."
+        },
+        {
+          "pregunta": "¿Puedo combinar productos de distintas categorías en un mismo pedido?",
+          "respuesta": "Sí, la mayoría de nuestros clientes arma un pedido combinado de golosinas, bebidas, nacionales, importados y consumo diario en un solo envío."
+        }
+      ]
+    },
+    {
+      "categoria": "Productos",
+      "preguntas": [
+        {
+          "pregunta": "¿Todos los productos tienen precio publicado?",
+          "respuesta": "Algunos productos muestran precio de referencia y otros figuran como 'Consultar', ya que varían según cantidad y disponibilidad. Siempre confirmamos el precio final por WhatsApp."
+        },
+        {
+          "pregunta": "¿Con qué frecuencia actualizan el catálogo?",
+          "respuesta": "Sumamos y renovamos productos de forma constante, especialmente en importados y bebidas de temporada. Si no encontrás algo puntual, consultanos por WhatsApp."
+        }
+      ]
+    },
+    {
+      "categoria": "Envíos y retiro",
+      "preguntas": [
+        {
+          "pregunta": "¿Hacen envíos o hay que retirar por el depósito?",
+          "respuesta": "Hacemos envíos a Temperley, Lomas de Zamora, Banfield, Adrogué y zonas cercanas. También podés coordinar el retiro por nuestro depósito en Temperley."
+        },
+        {
+          "pregunta": "¿Cuánto tarda en llegar un pedido?",
+          "respuesta": "Depende de la zona y el volumen del pedido. Te damos un tiempo estimado al confirmar la compra por WhatsApp."
+        }
+      ]
+    },
+    {
+      "categoria": "Pagos",
+      "preguntas": [
+        {
+          "pregunta": "¿Qué formas de pago aceptan?",
+          "respuesta": "Efectivo, transferencia bancaria y otros medios a coordinar según el pedido. Lo confirmamos junto con el resto de los detalles por WhatsApp."
+        }
+      ]
+    }
+  ]
+}

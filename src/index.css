@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@theme {
+  --font-heading: "Poppins", sans-serif;
+  --font-body: "Inter", sans-serif;
+
+  --color-primary: #f97316;
+  --color-primary-dark: #c2560c;
+  --color-primary-light: #ffedd5;
+
+  --color-secondary: #dc2626;
+  --color-secondary-dark: #991b1b;
+  --color-secondary-light: #fee2e2;
+
+  --color-accent: #2563eb;
+  --color-accent-dark: #1d4ed8;
+  --color-accent-light: #dbeafe;
+
+  --color-dark: #111827;
+  --color-muted: #6b7280;
+  --color-surface: #ffffff;
+  --color-surface-alt: #f9fafb;
+
+  --color-whatsapp: #25d366;
+  --color-whatsapp-dark: #1eb757;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    font-family: var(--font-body);
+    color: var(--color-dark);
+    background-color: var(--color-surface);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+  }
+}
+
+@layer utilities {
+  .container-site {
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .btn-whatsapp {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-[var(--color-whatsapp)] px-6 py-3 font-heading font-semibold text-white shadow-lg shadow-green-900/10 transition-all hover:bg-[var(--color-whatsapp-dark)] hover:shadow-xl active:scale-95;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-[var(--color-primary)] px-6 py-3 font-heading font-semibold text-white shadow-lg transition-all hover:bg-[var(--color-primary-dark)] active:scale-95;
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border-2 border-[var(--color-dark)] px-6 py-3 font-heading font-semibold text-[var(--color-dark)] transition-all hover:bg-[var(--color-dark)] hover:text-white active:scale-95;
+  }
+
+  .section-padding {
+    @apply py-16 sm:py-24;
+  }
+}
